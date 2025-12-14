@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css">
+
+</head>
+<style>
+    #email,#password{
+    /* margin-left: 60px; */
+    /* margin-bottom: 10px; */
+    margin-top: 0px;
+    height: 23px;
+    background-color: #717070;
+    color: rgb(242, 165, 92);
+}
+label{
+    margin-top: 20px;
+    display: inline-block;
+    margin-bottom: 0px;
+    color: rgb(242, 165, 92);
+    font-weight: bold;
+    font-size: 19px;
+}
+
+    .btn{
+        width: 100%;
+       max-width: 100px;
+        /* margin-left: 30px; */
+        /* display: block; */
+        /* margin: auto; */
+        /* margin-top: 30px; */
+        font-weight: bold;
+        font-size: 15px;
+        height: 25px;
+        cursor: pointer;
+        color: rgb(242, 165, 92);
+        background-color: #4d4a4a;
+
+    }
+    .form{
+        display: block;
+        width: 100%;
+        max-width: 400px;
+        border: 1px solid ;
+        border-radius: 10px;
+        height:400px;
+        margin: auto;
+         background-color: #5c5b5b
+    }
+     input:focus {
+  outline: none;
+  box-shadow: 0 0 8px rgba(255, 165, 0, 0.8);
+  border: 1px solid orange;
+}
+
+    h2{
+        text-align: center;
+        color: rgb(242, 165, 92);
+        font-size: 30px;
+
+    }
+    form{
+        display: block;
+        width: 100%;
+        max-width: 180px;
+        margin: auto;
+    }
+    hr{
+        font-weight: bold;
+        height: 4px;
+        background-color: rgb(242, 165, 92);;
+    }
+    .btnn{
+        display: flex;
+        justify-items: center;
+        width: 300px;
+        padding: 20px;
+
+    }
+
+</style>
+<body>
+    <div class="form">
+        <h2>Login & SignUp</h2>
+        <hr>
+        <form action="">
+            <label for="email">Enter Email</label>
+            <input type="text" id="email" placeholder="enter your email">
+            <br>
+            <label for="email">Enter Email</label>
+            <input type="text" id="password" placeholder="enter your password">
+            <br>
+            <!-- <br> -->
+           <div class="btnn">
+            
+             <button class="btn" onclick="signUp()"><i class="fa-solid fa-user-plus"></i> Sign Up</button>
+           </div>
+            <!-- <br>
+            <br> -->
+            <div class="btnn">
+                
+                <button class="btn" onclick="login()"><i class="fa-solid fa-user-plus"></i> Login</button>
+            </div>
+        </form>
+    </div>
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/toastify-js"></script>
+     <script src="https://www.gstatic.com/firebasejs/12.6.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/12.6.0/firebase-auth-compat.js"></script>
+    <script>
+        const firebaseConfig = {
+  apiKey: "AIzaSyD8uJQb0hHmzPkyNAuPcTQAwLUS-hLyoU8",
+  authDomain: "signin-2f133.firebaseapp.com",
+  projectId: "signin-2f133",
+  storageBucket: "signin-2f133.firebasestorage.app",
+  messagingSenderId: "504174856688",
+  appId: "1:504174856688:web:504e89bbc6d877f8073535",
+  //   measurementId: "G-K31S21R13F"
+};
+
+firebase.initializeApp(firebaseConfig);
+</script>
+<script src="app.js"></script>
+</body>
+</html>
